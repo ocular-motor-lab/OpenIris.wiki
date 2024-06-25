@@ -13,14 +13,14 @@ To quickly install and check OpenIris features, download [the latest version of 
 - The openiris main window will open. Select "Simulation" from the "Eye Tracking System" menu (default option) and hit Start Tracking.
 <img width="1081" alt="image" src="https://github.com/ocular-motor-lab/OpenIris/assets/56368456/1f54c22d-f992-4c80-adc0-0b5587a16d2f">
 
+> [!TIP]
+> In some cases, Windows requires manual permission to enable the plugins to work. On the first window of the program, under the "Eye Tracking System" drop-down menu, there should be more than three options. If you don't see more than three options, you need to enable them manually. To enable the available plugins, go to the release folder and its subfolders, right-click on a dll file, and select more options. Under the security section, check "Unblock" and hit ok. Repeat for all dll files. 
+
+![testdll copy](https://github.com/ocular-motor-lab/OpenIris/assets/56368456/78c4456b-dbb8-4ca9-9de5-8c3132f72073)
+
 - The default pupil, corneal reflection, and torsion pipeline will start tracking.
 <img width="1171" alt="Screen Shot 2024-06-25 at 3 32 58 PM" src="https://github.com/ocular-motor-lab/OpenIris/assets/56368456/be12c67a-8473-45fc-b0a5-fa29ac7fe02b">
 
-
-> [!TIP]
-> In some cases, Windows requires manual permission to enable the plugins to work. On the first window of the program, under the "Eye Tracking System" drop-down menu, there should be more than three options. If you don't see more than three options, you need to enable them manually. To enable the available plugins, go to the release folder and its subfolders directory, right-click on a dll file, and select more options. Under the security section, check "Unblock" and hit ok. Repeat for all dll files in the directory. 
-
-![testdll copy](https://github.com/ocular-motor-lab/OpenIris/assets/56368456/78c4456b-dbb8-4ca9-9de5-8c3132f72073)
 
 # Running Simulation
 Let's look at the different features of the OpenIris User Interface.
