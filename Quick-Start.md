@@ -2,7 +2,7 @@
 OpenIris is written in the C# programming language and relies on OpenCV and its wrapper for C# emguC to achieve real-time binocular performance exceeding 500 frames per second. C# provides a good balance between ease of development and performance. OpenIris currently targets .Net Framework 4.8 and is developed as a Windows application, but future versions will be upgraded to target newer versions of .Net to become cross-platform and run under Windows, Linux and macOS.
 
 
-# Download and setup
+# Download and Setup
 To quickly install and check OpenIris features, download [the latest version of the application](https://github.com/ocular-motor-lab/OpenIris/releases).
 - Download the release zip file in the desired directory
 - Unzip the folder
