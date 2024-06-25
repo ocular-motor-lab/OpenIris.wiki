@@ -2,7 +2,7 @@ Welcome to the OpenIris wiki!
 
 FAQ!
 
-- Quick Start
+- [Quick Start](https://github.com/ocular-motor-lab/OpenIris/wiki/Quick-Start)
   - System Requirements
   - Download and setup
   - Running Simulation
