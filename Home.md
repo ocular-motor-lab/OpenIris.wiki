@@ -4,9 +4,9 @@ FAQ!
 
 - [Quick Start](https://github.com/ocular-motor-lab/OpenIris/wiki/Quick-Start)
   - System Requirements
-  - Download and setup
+  - Download and Setup
   - Running Simulation
-    - different windows and default options
+    - User-Interface and other core features
 
 - Hardware Plugin
   - Example Hardware system
