@@ -15,7 +15,6 @@ To quickly install and explore OpenIris's cool features, download [the latest ve
 
 > [!TIP]
 > In some cases, Windows requires manual permission to enable the plugins to work. On the first window of the program, under the "Eye Tracking System" drop-down menu, there should be more than three options. If you don't see more than three options, you need to enable them manually. To enable the available plugins, go to the release folder and its subfolders, right-click on a dll file, and select more options. Under the security section, check "Unblock" and hit ok. Repeat for all dll files. 
-
 [Would you happen to know how to fix this? Please join the project, and let's improve it together.]  
 
 ![testdll copy](https://github.com/ocular-motor-lab/OpenIris/assets/56368456/78c4456b-dbb8-4ca9-9de5-8c3132f72073)
