@@ -3,14 +3,14 @@ OpenIris is written in the C# programming language and relies on OpenCV and its 
 
 
 # Download and Setup
-You can test and try the OpenIris without a camera. You can run a built-in simulation video.
-To quickly install and check OpenIris features, download [the latest version of the application (from here)](https://github.com/ocular-motor-lab/OpenIris/releases).
+You can test and try the OpenIris even without a camera by running the built-in simulation video.
+To quickly install and explore OpenIris's cool features, download [the latest version of the application (from here)](https://github.com/ocular-motor-lab/OpenIris/releases).
 - Download the release zip file in the desired directory
 - Unzip the folder
 - Inside the unzipped release folder, open the openiris.exe file
 <img width="902" alt="Screen Shot 2024-06-25 at 3 25 23 PM" src="https://github.com/ocular-motor-lab/OpenIris/assets/56368456/47ce081c-1a94-4d89-b8a6-1353a21ae698">
 
-- The openiris main window will open. Select "Simulation" from the "Eye Tracking System" menu (default option) and hit Start Tracking.
+- On the OpenIris main window, select "Simulation" from the "Eye Tracking System" menu and click on "Start Tracking".
 <img width="1081" alt="image" src="https://github.com/ocular-motor-lab/OpenIris/assets/56368456/1f54c22d-f992-4c80-adc0-0b5587a16d2f">
 
 > [!TIP]
