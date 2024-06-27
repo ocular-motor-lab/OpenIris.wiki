@@ -10,7 +10,7 @@ To quickly install and explore OpenIris's cool features, download [the latest ve
 - Inside the unzipped release folder, open the openiris.exe file
 <img width="902" alt="Screen Shot 2024-06-25 at 3 25 23 PM" src="https://github.com/ocular-motor-lab/OpenIris/assets/56368456/47ce081c-1a94-4d89-b8a6-1353a21ae698">
 
-- On the OpenIris main window, select "Simulation" from the "Eye Tracking System" menu and click on "Start Tracking".
+- On the OpenIris main window, select "Simulation" from the "Eye Tracking System" menu and click on "Start Tracking". On the OpenIris main window that we selected, "Simulation", the available hardware plugin can be selected to initiate the cameras or, instead, the simulation or previously saved videos can be opened to look at or re-process.
 <img width="1081" alt="image" src="https://github.com/ocular-motor-lab/OpenIris/assets/56368456/1f54c22d-f992-4c80-adc0-0b5587a16d2f">
 
 > [!TIP]
@@ -24,8 +24,30 @@ To quickly install and explore OpenIris's cool features, download [the latest ve
 
 
 # Running Simulation
-Let's look at the different features of the OpenIris User Interface.
+Let's look at the most commonly used features of the OpenIris User Interface together.
+## Configuration Page 
+Click on "File" and select "Configuration". This will open a new window that contains the information about three plugins.  
+
+### Hardware Plugin 
+The second column of the configuration page is dedicated to modifying the parameters of the selected hardware system. Modifying the parameters that need to be set before initiating the cameras, requires restarting the cameras. Otherwise, the parameters can be changed online.
+To develop a new hardware plugin, please read XX. 
 
 
 
-## different windows and default options, etc.
+### Tracking Plugin 
+
+
+### Calibration Plugin
+
+## Online Tracking
+### Setup
+#### Session
+#### Camera Position and Exposure
+#### Calibration
+#### Start Recording
+#### Tracking Pipeline Parameters
+
+### Viewer
+### Log
+### Debug
+
